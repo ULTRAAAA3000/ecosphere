@@ -389,3 +389,17 @@ canvas {
     height: 380px;
   }
 }
+
+.gn-foot {
+  text-align: center;
+  font-size: 0.75rem;
+  padding: 4px 0 8px;
+}
+.gn-foot a {
+  color: var(--mute);
+  text-decoration: none;
+}
+.gn-foot a:hover {
+  color: var(--text);
+  text-decoration: underline;
+}
